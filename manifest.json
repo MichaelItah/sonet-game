@@ -1,0 +1,18 @@
+{
+  "name": "Sonet and the Crystal of Balance",
+  "short_name": "Sonet",
+  "description": "3D Action Adventure Game",
+  "start_url": "./sonet_game.html",
+  "display": "standalone",
+  "orientation": "landscape",
+  "background_color": "#0a0a2a",
+  "theme_color": "#1E90FF",
+  "icons": [
+    {
+      "src": "icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
